@@ -16,3 +16,4 @@ onlyBuiltDependencies:
   - tiny-secp256k1
   - usb
   - utf-8-validate
+trustLockfile: true
